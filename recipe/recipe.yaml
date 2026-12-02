@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
   python_min: "3.14"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/catalystcoop.pudl_diff/catalystcoop_pudl_diff-${{ version }}.tar.gz
-  sha256: cc5c82099f92b2d9e85263f724fc76169729156c679531cd8979a1002cf301e8
+  sha256: b60f19753c47cb7fd7f465f42f77ee9438fc9a8396a25ad77c278526f1120999
 
 build:
   number: 0
